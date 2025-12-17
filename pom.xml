@@ -8,11 +8,11 @@
         <version>4.0.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.renderDeployment</groupId>
-    <artifactId>renderDemo</artifactId>
+    <groupId>com.order-service</groupId>
+    <artifactId>Order-Service</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>renderDemo</name>
-    <description>renderDemo</description>
+    <name>Order-Service</name>
+    <description>Order-Service</description>
     <url/>
     <licenses>
         <license/>
